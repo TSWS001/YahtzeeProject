@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../YahtzeeProject.Application/YahtzeeProject.Application.csproj" />
+  <Project Path="../YahtzeeProject.Domain/YahtzeeProject.Domain.csproj" />
+  <Project Path="../YahtzeeProject.Infrastructure/YahtzeeProject.Infrastructure.csproj" />
+  <Project Path="YahtzeeProject.csproj" />
+</Solution>

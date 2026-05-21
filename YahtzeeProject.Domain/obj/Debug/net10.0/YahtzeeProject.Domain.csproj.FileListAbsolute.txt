@@ -1,0 +1,11 @@
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\bin\Debug\net10.0\YahtzeeProject.Domain.deps.json
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\bin\Debug\net10.0\YahtzeeProject.Domain.dll
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\bin\Debug\net10.0\YahtzeeProject.Domain.pdb
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\obj\Debug\net10.0\YahtzeeProject.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\obj\Debug\net10.0\YahtzeeProject.Domain.AssemblyInfoInputs.cache
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\obj\Debug\net10.0\YahtzeeProject.Domain.AssemblyInfo.cs
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\obj\Debug\net10.0\YahtzeeProject.Domain.csproj.CoreCompileInputs.cache
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\obj\Debug\net10.0\YahtzeeProject.Domain.dll
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\obj\Debug\net10.0\refint\YahtzeeProject.Domain.dll
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\obj\Debug\net10.0\YahtzeeProject.Domain.pdb
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Domain\obj\Debug\net10.0\ref\YahtzeeProject.Domain.dll

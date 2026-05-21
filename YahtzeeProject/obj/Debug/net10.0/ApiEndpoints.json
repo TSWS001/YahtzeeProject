@@ -1,0 +1,128 @@
+[
+  {
+    "ContainingType": "YahtzeeProject.Controllers.GameController",
+    "Method": "GetMatchHistory",
+    "RelativePath": "Game/{playerId}/match-history",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "playerId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "amount",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YahtzeeProject.Controllers.GameController",
+    "Method": "GetRollResult",
+    "RelativePath": "Game/get-rolls/{playerId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "playerId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Int32[]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "YahtzeeProject.Controllers.GameController",
+    "Method": "MatchResolution",
+    "RelativePath": "Game/match-resolution",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PlayerOneId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "PlayerTwoId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YahtzeeProject.Controllers.GameController",
+    "Method": "PlayTurn",
+    "RelativePath": "Game/play-turn",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "YahtzeeProject.Application.Game.Commands.PlayTurn.PlayTurnCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Int32",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "YahtzeeProject.Controllers.GameController",
+    "Method": "ResetTurns",
+    "RelativePath": "Game/reset-turns/{playerId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "playerId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YahtzeeProject.Controllers.PlayersController",
+    "Method": "CreatePlayer",
+    "RelativePath": "Players",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "YahtzeeProject.Application.Players.Commands.CreatePlayer.CreatePlayerCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

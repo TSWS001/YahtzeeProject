@@ -1,0 +1,17 @@
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\bin\Debug\net10.0\YahtzeeProject.Infrastructure.deps.json
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\bin\Debug\net10.0\YahtzeeProject.Infrastructure.dll
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\bin\Debug\net10.0\YahtzeeProject.Infrastructure.pdb
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\bin\Debug\net10.0\YahtzeeProject.Application.dll
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\bin\Debug\net10.0\YahtzeeProject.Domain.dll
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\bin\Debug\net10.0\YahtzeeProject.Application.pdb
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\bin\Debug\net10.0\YahtzeeProject.Domain.pdb
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\YahtzeeProject.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\YahtzeeProject.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\YahtzeeProject.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\YahtzeeProject.Infrastructure.AssemblyInfo.cs
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\YahtzeeProject.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\YahtzeeP.4315AF26.Up2Date
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\YahtzeeProject.Infrastructure.dll
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\refint\YahtzeeProject.Infrastructure.dll
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\YahtzeeProject.Infrastructure.pdb
+C:\Users\XinleiLin\source\repos\YahtzeeProject.Infrastructure\obj\Debug\net10.0\ref\YahtzeeProject.Infrastructure.dll
